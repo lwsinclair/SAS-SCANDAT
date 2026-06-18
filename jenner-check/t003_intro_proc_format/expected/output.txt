@@ -1,0 +1,18 @@
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : HEIGHT Height in inches
+
+                              N
+        Gender              Obs           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        F                     9     58.9000000      4.4936066     52.5000000     64.0000000
+        M                    10     63.5000000      4.7218170     55.8000000     70.5000000
+        -----------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+Gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+F                 9     47.37            9        47.37
+M                10     52.63           19       100.00

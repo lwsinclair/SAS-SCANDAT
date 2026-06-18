@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_intro_proc_format",
+  "source_file": "1. SAS intro/SAS examples.sas",
+  "source_blob_sha": "f798e48a6311f84dd6a58c65552a9f84075f18ad",
+  "source_commit": "a68d6a3e98b1148a7c5e42c933fde88e652ace3f",
+  "tier": "real_data",
+  "notes": "User-defined PROC FORMAT ($sex) from the intro examples, applied to PROC MEANS (CLASS) and PROC FREQ summaries of sashelp.class."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_intro_proc_means",
+  "source_file": "1. SAS intro/SAS examples.sas",
+  "source_blob_sha": "f798e48a6311f84dd6a58c65552a9f84075f18ad",
+  "source_commit": "a68d6a3e98b1148a7c5e42c933fde88e652ace3f",
+  "tier": "real_data",
+  "notes": "PROC MEANS on sashelp.class, overall and CLASS sex (from SAS intro examples). No external data needed."
+}
